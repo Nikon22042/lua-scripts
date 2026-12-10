@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+librosa
+sounddevice
+PyQt5
+pyqtgraph

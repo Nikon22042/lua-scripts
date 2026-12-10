@@ -1,0 +1,21 @@
+# Audio (commercial recordings stay local)
+songs/
+*.wav
+*.m4a
+*.mp3
+*.flac
+
+# Generated output
+results/
+tests/results/
+
+# Archives
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.spyproject/
+.venv/
+venv/
